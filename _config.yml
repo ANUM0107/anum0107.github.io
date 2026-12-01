@@ -16,17 +16,16 @@
 title: "My Portfolio"
 email:
 description: >-
-  Portfolio of an HKU Business School student. Includes a short introduction
-  and a link to our ACCT 3112 final project.
-github_username: USERNAME
+  Portfolio of an HKU Business School student.
+github_username: ANUM0107
 minimal_mistakes_skin: default
 search: true
 
-url: "https://USERNAME.github.io"
+url: "https://ANUM0107.github.io"
 
 author:
-  name: "Your Name"
-  bio: "HKU Business School student interested in accounting data analytics."
+  name: "Munha Lee"
+  bio: "HKU Business School student"
   location: "Hong Kong"
   links:
     - label: "GitHub"
